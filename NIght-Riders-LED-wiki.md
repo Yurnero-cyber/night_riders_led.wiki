@@ -1,6 +1,6 @@
 # Welcome to the night_riders_led wiki!
 
-There are many videos of LED projects using Arduino/ESP32.
+There are many videos of LED projects using Arduino/ESP32. Now where do I start?
 
 
 ***
