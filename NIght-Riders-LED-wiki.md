@@ -2,9 +2,17 @@
 
 There are many videos of LED projects using Arduino/ESP32.
 
+
+***
+
+
 ## The first one
 
-### Overthinking
+### Overthinking  
+
+<img src="https://media.giphy.com/media/kspVl6FzbdblOMKRmM/giphy.gif" width="160" height="90" />
+
+
 
 This time I'm creating something that looks like [this](https://www.youtube.com/watch?v=e1FVSpkw6q4), so nothing too complicated.
 
